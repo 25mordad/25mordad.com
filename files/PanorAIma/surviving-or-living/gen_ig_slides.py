@@ -1227,6 +1227,79 @@ SLIDES_BY_SECTION = {"01": [
         "body": "این بخش هفتم از نوشتار «زنده‌ماندن یا زیستن؟» بود. امید، نه در خودِ تاب‌آوری، بلکه در توان تشخیص لحظه‌ای است که دیگر نباید تاب آورد. بخش بعد: آنچه ماند، آنچه خرج شد.",
         "illustration": "Dawn just past the end of the ridge, where the narrow path widens into open warm ochre ground. The walker sets the lantern down beside several others, where faceless figures, women and men, have begun to build something together. The cold slate blue valley lies far behind. Warm, open, hopeful composition.",
     },
+], "08": [
+    # Motif: a long table on open land with two woven baskets — warm ochre for what was kept,
+    # cold slate blue for what was spent. War arrives as a new dark stone that belongs to
+    # neither basket yet. The quote slide echoes section 1's split road.
+    {
+        "slug": "cover",
+        "tag": "بخش هشتم و پایانی",
+        "title": "آنچه ماند، آنچه خرج شد",
+        "subtitle": "از نوشتار «زنده‌ماندن یا زیستن؟»",
+        "author": "بهمن رشادی",
+        "body": "",
+        "illustration": "A long simple wooden table standing outdoors on wide open land at dusk. Between two large woven baskets — one warm ochre, one cold slate blue — a single faceless figure stands sorting a few everyday objects laid out on the table. Wide composition, generous empty sky.",
+    },
+    {
+        "slug": "taghdim",
+        "tag": "تقدیم",
+        "body": "این نوشته را به یاد کسانی آغاز می‌کنم که به زنده‌ماندن بسنده نکردند. کسانی که بخشی از زندگی، آرامش، یا حتی جان خود را گذاشتند تا زیستن برای دیگران ممکن‌تر شود: زیستن با کرامت، با انتخاب، با آینده‌ای که بشود برایش برنامه ریخت. آن‌هایی که نامشان را می‌دانیم. آن‌هایی که نامشان در شلوغی روزها گم شده. و آن‌هایی که هنوز در دل زندگی روزمره ما ادامه دارند.",
+        "illustration": "The same long table at night, empty of people. Inside the warm ochre basket a small oil lamp has been left glowing; the cold slate blue basket beside it sits in shadow. Everything else is calm, dim slate blue. Minimal, solemn, respectful stillness.",
+    },
+    {
+        "slug": "do-sotun",
+        "title": "دو ستون",
+        "body": "هر دوامی دو ستون دارد: آنچه نگه داشته‌ای، و آنچه برای نگه‌داشتنش داده‌ای. از بیرون، جامعه ایران معمولاً فقط با ستون اول دیده می‌شود: مردمی که هنوز کار می‌کنند، می‌خندند، خانه می‌سازند و بچه بزرگ می‌کنند. ستون دوم آرام‌تر پر شده، و کمتر کسی جمعش را زده است.",
+        "illustration": "In the foreground, in warm ochre light, faceless figures, women and men, work, laugh, build a small house and carry a child on their shoulders. Behind them, half hidden in cold slate blue shadow, the slate blue basket on the long table is quietly filling up, unnoticed. Layered, wide composition.",
+    },
+    {
+        "slug": "anche-mand",
+        "title": "آنچه ماند",
+        "body": "زندگی روزمره از کار نیفتاد. خانواده و دوستان هنوز همدیگر را نگه می‌دارند. زبان، شوخی، هنر و حافظه هنوز مال خود مردم است. و روایت رسمی هنوز کامل پذیرفته نشده؛ یعنی عادی‌سازی تمام نشده است.",
+        "illustration": "Close view of the warm ochre basket on the table, holding a loaf of bread, a small glowing oil lamp, a long-necked string instrument, a blank picture frame and a sprig of green. Two faceless hands rest gently on its rim. Warm, close, tender composition.",
+    },
+    {
+        "slug": "anche-kharj-shod",
+        "title": "آنچه خرج شد",
+        "body": "خواب و سلامت. پس‌انداز و برنامه‌ی سال بعد. اعتماد به غریبه‌ها. توقع از زندگی. و بخشی از آدم‌هایی که رفتند. هیچ‌کدام یک‌باره از دست نرفت؛ ذره‌ذره، و هر بار برای اینکه امروز بگذرد.",
+        "illustration": "Close view of the cold slate blue basket on the table, holding a pillow, a nearly empty hourglass, a flat empty coin purse and a closed suitcase. Beside the table stands one empty chair. Fine slate blue sand trickles slowly from a gap in the basket's weave. Quiet, still composition.",
+    },
+    {
+        "slug": "satr-taze",
+        "title": "یک سطر تازه",
+        "body": "تورم، فیلترینگ و بی‌ثباتی سال‌هاست در این حساب نوشته شده‌اند؛ آن‌قدر که دیگر به چشم نمی‌آیند. جنگ سطر تازه‌ای است که هنوز معلوم نیست در کدام ستون می‌نشیند. کسی نمی‌داند چقدر طول می‌کشد. اگر طول بکشد، احتمالاً برایش هم زبان تازه و شوخی تازه می‌سازیم و آستانه‌ی تحملمان بالا می‌رود. بخشی از این، شرط زنده‌ماندن است.",
+        "illustration": "The long table at dusk. On the far horizon, heavy cold slate blue smoke and storm clouds rise. On the table, exactly between the two baskets, lies a new heavy dark stone that belongs to neither yet. The faceless figure stands looking at it, hands not yet touching it. Tense, quiet, wide composition.",
+    },
+    {
+        "slug": "tahvil-nemidahim",
+        "title": "آنچه به جنگ تحویل نمی‌دهیم",
+        "body": "خطر از جایی شروع می‌شود که جنگ از وضعیتی استثنایی به زمینه‌ی عادی زندگی سُر بخورد؛ آن‌وقت هزینه‌اش را هم، مثل بقیه، ذره‌ذره از آینده می‌پردازیم. شروع و پایان جنگ در دست ما نیست. اما اینکه چه چیزی را به آن تحویل ندهیم، هست: زبانمان، استانداردهایمان، حساسیتمان به تحقیر، و این آگاهی که این وضعیت استثنایی است، نه طبیعی.",
+        "illustration": "The faceless figure stands upright and steady, holding the warm ochre basket close against the chest, the small lamp inside still burning. Cold slate blue smoke from the distant horizon drifts low across the land around their feet but does not reach the basket. Firm, calm, centered composition.",
+    },
+    {
+        "slug": "kodam-samt",
+        "title": "این حساب به کدام سمت می‌رود؟",
+        "body": "مسئله این نیست که کدام ستون بلندتر است. مسئله این است که این حساب به کدام سمت می‌رود: آیا آنچه مانده می‌تواند دوباره چیزی بسازد، یا فقط کمک می‌کند خرج‌کردن ادامه پیدا کند؟",
+        "illustration": "The long table on a gentle slope. From the warm ochre basket, seeds spill onto the ground and small ochre shoots begin to grow in a line toward an open bright horizon. From the cold slate blue basket, a thin stream of slate blue sand runs the other way, downhill into fog. The faceless figure stands between the two directions. Balanced, wide composition.",
+    },
+    {
+        "slug": "zende-mandan-ya-zistan",
+        "body": "جامعه ایران زنده مانده است، و این دستاورد کمی نیست. اما زنده‌ماندن را نباید با زیستن اشتباه گرفت. و هرچه این دو بیشتر یکی گرفته شوند، بازگشت از آن سخت‌تر می‌شود.",
+        "quote": True,
+        "illustration": "A single faceless figure stands where one path splits in two. One branch is a narrow, flat cold slate blue corridor between high grey walls, leading only to more of the same. The other opens into wide warm ochre land with growing plants and a low sun. Seen from behind, the figure has not yet chosen. Wide, still, symbolic composition.",
+    },
+    {
+        "slug": "sotun-to",
+        "title": "ستون تو",
+        "body": "اگر ترازنامه‌ی این چند سالِ زندگی خودت را بنویسی، در ستون «ماند» چه می‌گذاری، و در ستون «خرج شد» چه؟",
+        "illustration": "Close, eye-level view of a simple table facing the viewer. On it stand two small empty baskets side by side, one warm ochre, one cold slate blue, waiting to be filled. A chair is pulled back slightly, as if inviting someone to sit down. Calm, open, inviting composition.",
+    },
+    {
+        "slug": "payan",
+        "title": "پایان",
+        "body": "این بخش پایانی نوشتار «زنده‌ماندن یا زیستن؟» بود. متن کامل هر هشت بخش، همراه با منابع، در «فراتر از قاب». لینک در بایو.",
+        "illustration": "The cover scene seen from much farther away, at dawn: the long table with its two baskets is now tiny in a vast warm ochre landscape, and across the land many other small tables with faceless figures, women and men, can be seen gathering around their own baskets. The cold slate blue fog lies only at the far edges. Wide, open, quietly hopeful composition.",
+    },
 ]}
 
 HTML = """<!doctype html><html lang="fa" dir="rtl"><head><meta charset="utf-8">
@@ -1247,6 +1320,7 @@ HTML = """<!doctype html><html lang="fa" dir="rtl"><head><meta charset="utf-8">
   .subtitle{font-size:34px;font-weight:300;color:#4d5b6b;margin-top:22px;line-height:1.6}
   .author{font-size:30px;font-weight:500;color:#b8702a;margin-top:14px}
   .body{font-size:33px;font-weight:400;line-height:1.85;color:#2a221a;margin-top:10px;text-align:justify}
+  .body.quote{font-size:46px;font-weight:700;line-height:1.75;color:#1a1410;text-align:right;margin-top:40px}
   .ref{font-size:22px;font-weight:300;color:#7a8391;margin-top:18px}
   .footer{position:absolute;left:72px;right:72px;bottom:38px;display:flex;justify-content:space-between;
     align-items:center;font-size:22px;color:#4d5b6b;font-weight:400;direction:ltr}
@@ -1313,7 +1387,7 @@ def render_slide(idx: int, slide: dict, illus_dir: Path, output_dir: Path, total
             .replace("__TITLE__", f'<div class="title">{slide["title"]}</div>' if slide.get("title") else "")
             .replace("__SUBTITLE__", f'<div class="subtitle">{slide["subtitle"]}</div>' if slide.get("subtitle") else "")
             .replace("__AUTHOR__", f'<div class="author">{slide["author"]}</div>' if slide.get("author") else "")
-            .replace("__BODY__", f'<div class="body">{slide["body"]}</div>' if slide.get("body") else "")
+            .replace("__BODY__", f'<div class="body{" quote" if slide.get("quote") else ""}">{slide["body"]}</div>' if slide.get("body") else "")
             .replace("__REF__", f'<div class="ref">{slide["ref"]}</div>' if slide.get("ref") else "")
             .replace("__IDX__", f"{idx} / {total}"))
     tmp = illus_dir / f"_tmp-{nn}.html"
@@ -1330,7 +1404,7 @@ def render_slide(idx: int, slide: dict, illus_dir: Path, output_dir: Path, total
                 const b = document.querySelector('.body');
                 const last = document.querySelector('.panel').lastElementChild;
                 if (!b || !last) return;
-                let fs = 33;
+                let fs = parseFloat(getComputedStyle(b).fontSize);
                 while (last.getBoundingClientRect().bottom > 1270 && fs > 24) {
                     fs -= 1;
                     b.style.fontSize = fs + 'px';
